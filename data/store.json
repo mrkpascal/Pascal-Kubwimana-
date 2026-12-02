@@ -1,0 +1,86 @@
+{
+  "adminPasswordHash": null,
+  "users": [],
+  "library": [
+    {
+      "id": "lib-cv-pascal",
+      "title": "Pascal Kubwimana — Official Curriculum Vitae",
+      "category": "Document",
+      "description": "Complete professional CV covering management experience at LOAF Bakery, financial accounting, networking, CCTV, and academic credentials.",
+      "version": "2025 Edition",
+      "fileSize": "420 KB",
+      "isFree": true,
+      "priceRwf": 0,
+      "storedFileName": null,
+      "publicAssetName": "Mr._Pascal_s_CV_60b9cbe5.pdf",
+      "inlineContent": null,
+      "createdAt": "2026-12-01T14:41:28.289Z"
+    },
+    {
+      "id": "lib-book-ops",
+      "title": "Practical Operations & Daily Accounting Handbook",
+      "category": "Book",
+      "description": "Step-by-step field manual on closing daily retail books, managing cash flow, organizing shift handovers, and maintaining service quality.",
+      "version": "v1.2",
+      "fileSize": "18 KB",
+      "isFree": false,
+      "priceRwf": 5000,
+      "storedFileName": null,
+      "publicAssetName": null,
+      "inlineContent": "PRACTICAL OPERATIONS & DAILY ACCOUNTING HANDBOOK\nAuthor: Pascal Kubwimana (Kigali City, Rwanda)\n\n1. Morning Readiness & Shift Planning\n- Verify opening inventory counts and float cash before customer arrival.\n- Assign clear counter, kitchen/production, and cleanliness roles.\n\n2. Same-Day Financial Reconciliation\n- Record every receipt and supplier outlay at the time of transaction.\n- Reconcile cash drawer vs. ledger totals before closing each shift.\n- Deliver a concise 1-page daily variance and margin summary to ownership.\n\n3. Customer Quality & Competitive Positioning\n- Inspect product consistency prior to display.\n- Track repeat customer feedback weekly to stay ahead of local competitors.",
+      "createdAt": "2026-12-01T14:41:28.289Z"
+    },
+    {
+      "id": "lib-app-ledger",
+      "title": "Small Business Daily Cashbook & Sales Tracker (CSV Template + Guide)",
+      "category": "Application",
+      "description": "Ready-to-use structured accounting ledger workbook for bakeries, cafes, and retail shops to track daily sales, expenses, and net balance.",
+      "version": "v2.0",
+      "fileSize": "12 KB",
+      "isFree": true,
+      "priceRwf": 0,
+      "storedFileName": null,
+      "publicAssetName": null,
+      "inlineContent": "Date,Category,Description,Cash_In_RWF,Cash_Out_RWF,Recorded_By,Notes\n2025-06-01,Sales,Morning Counter Sales,185000,0,Pascal Kubwimana,Balanced\n2025-06-01,Supplies,Flour & Packaging Restock,0,64000,Pascal Kubwimana,Receipt #104\n2025-06-01,Utilities,Internet & Power Token,0,15000,Pascal Kubwimana,Prepaid",
+      "createdAt": "2026-12-01T14:41:28.289Z"
+    },
+    {
+      "id": "lib-prog-netcheck",
+      "title": "LAN & Workstation Maintenance Diagnostic Utility Pack",
+      "category": "Program",
+      "description": "Cross-platform troubleshooting scripts and preventive maintenance checklist for office PCs, cyber cafes, routers, and CCTV NVR checks.",
+      "version": "v1.4",
+      "fileSize": "14 KB",
+      "isFree": false,
+      "priceRwf": 10000,
+      "storedFileName": null,
+      "publicAssetName": null,
+      "inlineContent": "#!/usr/bin/env bash\n# LAN & Workstation Diagnostic Utility Pack — Pascal Kubwimana\necho \"=== Network Connectivity Check ===\"\nping -c 3 8.8.8.8 || echo \"WAN unreachable - inspect router uplink\"\necho \"=== Disk Usage Summary ===\"\ndf -h\necho \"=== Checklist: Verify CCTV NVR recording retention & UPS battery status ===\"",
+      "createdAt": "2026-12-01T14:41:28.289Z"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-studio-portrait",
+      "title": "Official Studio Portrait",
+      "caption": "Personal branding portrait of Pascal Kubwimana.",
+      "location": "Kigali City, Rwanda",
+      "year": "2025",
+      "imageUrl": "/assets/aistudio/DSC_0001_b86f3b5d.jpg",
+      "storedFileName": null,
+      "createdAt": "2026-12-01T14:41:28.289Z"
+    },
+    {
+      "id": "gal-cv-profile",
+      "title": "Executive Profile Card",
+      "caption": "Professional credential overview and leadership summary.",
+      "location": "Kigali City, Rwanda",
+      "year": "2025",
+      "imageUrl": "/assets/aistudio/DSC_0001_b86f3b5d.jpg",
+      "storedFileName": null,
+      "createdAt": "2026-12-01T14:41:28.289Z"
+    }
+  ],
+  "payments": [],
+  "requests": []
+}

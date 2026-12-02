@@ -1,0 +1,124 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 5.5rem;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes rainbow-flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+.neon-rainbow-btn {
+  position: relative;
+  isolation: isolate;
+  z-index: 0;
+}
+
+.neon-rainbow-btn::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  padding: 2px;
+  border-radius: inherit;
+  background: linear-gradient(
+    90deg,
+    #ff2e93,
+    #ff8a00,
+    #facc15,
+    #22d3ee,
+    #3b82f6,
+    #a855f7,
+    #ff2e93
+  );
+  background-size: 240% 240%;
+  animation: rainbow-flow 5s linear infinite;
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.neon-rainbow-btn::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  background: linear-gradient(
+    90deg,
+    #ff2e93,
+    #ff8a00,
+    #facc15,
+    #22d3ee,
+    #3b82f6,
+    #a855f7,
+    #ff2e93
+  );
+  background-size: 240% 240%;
+  animation: rainbow-flow 5s linear infinite;
+  filter: blur(8px);
+  opacity: 0.42;
+  z-index: -1;
+  pointer-events: none;
+  transition: opacity 0.2s ease, filter 0.2s ease;
+}
+
+.neon-rainbow-btn:hover::after {
+  opacity: 0.8;
+  filter: blur(11px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .neon-rainbow-btn::before,
+  .neon-rainbow-btn::after {
+    animation: none;
+  }
+}
